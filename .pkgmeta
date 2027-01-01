@@ -17,8 +17,8 @@ externals:
         tag: latest
 
 ignore:
+    - LibStub/tests
     - LICENSE.md
     - README.md
     - LittleHelpForTranslators.md
     - ImportStringHelp.md
-    - .travis.yml
